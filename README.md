@@ -18,7 +18,7 @@ Consider a system of $N$ independent classical molecules with non-degenerate ene
 
 * **Critical population temperature ($T_c$) of the third level:**  
   Imposing $\langle N_3 \rangle = N p_3 \sim 1$ in the low-temperature regime yields the threshold above which the highest energy level becomes appreciably populated:
-  $$T_c \simeq \frac{10\epsilon}{k_B \log N}$$
+  $$T_c \simeq \frac{10\epsilon}{k_B \log N}.$$
   For the simulation parameters $N = 1000$ and $\epsilon = 1.0 \times 10^{-21}\text{ J}$ ($\epsilon/k_B \approx 72.4\text{ K}$), this gives **$T_c \approx 104.853\text{ K}$**.
 
 * **Internal energy, heat capacity, and energy fluctuations:**
