@@ -14,7 +14,7 @@ Consider a system of $N$ independent classical molecules with non-degenerate ene
   $$Z_1 = \sum_{i=1}^{3} e^{-\beta\epsilon_i} = 1 + e^{-\beta\epsilon} + e^{-10\beta\epsilon}, \qquad Z = Z_1^N$$
 
 * **Equilibrium occupation probabilities:**
-  $$p_i = \frac{e^{-\beta\epsilon_i}}{Z_1}, \qquad i \in \{1, 2, 3\}$$
+  $$p_i = \frac{e^{-\beta\epsilon_i}}{Z_1}, \qquad i \in {1, 2, 3}$$
 
 * **Critical population temperature ($T_c$) of the third level:**  
   Imposing $\langle N_3 \rangle = N p_3 \sim 1$ in the low-temperature regime yields the threshold above which the highest energy level becomes appreciably populated:
